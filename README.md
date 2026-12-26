@@ -101,13 +101,15 @@
 
 ## 🐋 鲸歌·大肥鱼　v1.0.3
 
-**DeepSeek 特化版**　·　调校基准 **DeepSeek-V4.1-Flash-1214**　·　[前往 Release ↗](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/whalesong-v1.0.3)
+**DeepSeek 特化版**　·　Tavo / SillyTavern　·　调校基准 **DeepSeek-V4.1-Flash-1214**　·　[前往 Release ↗](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/whalesong-v1.0.3)
 
 鲸歌是我专门为 DeepSeek 调校的系列。「大肥鱼」是系列首作，也是一位爱逛论坛和小说站的鲸鱼女仆写手。她平时留在幕后，把舞台让给故事里的人。
 
 我希望她能好好讲故事，也能写好常规成人亲密场景（NSFW）。日常戏里，人物能在一句家常话里听出彼此的心思。到了亲密时刻，两个人依然有自己的说话方式，前面建立的感情和默契也能接得上。
 
 **v1.0.3** 加强了对人物知情范围的约束。你悄悄买了车票，对方未必能看出你准备了惊喜。两个人对关系的理解也可能不同。对话示例里的往事，只有设定或剧情确认过才算数。
+
+**选择平台**　Tavo 版保留 `<bubble>` 格式，已导入原版 1.0.3 的用户无需重装。酒馆版请在 SillyTavern 的 **Chat Completion（聊天补全）** 预设栏导入，默认直接输出正文。
 
 ### 怎么切换人称？
 
@@ -260,12 +262,12 @@
 
 **芥末奶** 支持两个平台，详见[平台选择与导入](#选一个适合你的版本)。
 
-**其他 Tavo 预设**
+**鲸歌与其他预设**
 
 1. 打开对应的发布页，在页面下方的 **Assets** 里下载一个文件即可。
-   - [鲸歌·大肥鱼 v1.0.3](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/whalesong-v1.0.3) 请选择 `Whalesong-Big-Fat-Fish_1.0.3.zip`。
+   - [鲸歌·大肥鱼 v1.0.3](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/whalesong-v1.0.3) 按平台选择 `Whalesong-Big-Fat-Fish_1.0.3_Tavo.zip` 或 `Whalesong-Big-Fat-Fish_1.0.3_SillyTavern.zip`。
    - [织语与织境 v1.1.1](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/v1.1.1) 请选择 `1.1.1.zip`，内含两个预设。
-2. 跳过 GitHub 自动生成的 **Source code** 源码包。解压下载的 ZIP，备份已有预设，再把需要的中文 JSON 文件导入 Tavo。
+2. 跳过 GitHub 自动生成的 **Source code** 源码包。解压下载的 ZIP，备份已有预设，再将 JSON 导入对应平台。酒馆版请在 **Chat Completion（聊天补全）** 的生成参数面板导入。
 
 **伊芙琳·织境低限制版（Less Restricted）** 单独提供，更新进度可能与标准版不同。可在[历次发布](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases)中查看。
 
@@ -279,7 +281,7 @@
 
 ## English
 
-This is my personal collection of Chinese-language presets for interactive fiction and roleplay. Wasabi Milk supports Tavo and SillyTavern. The other series currently ship for Tavo. Each series has its own version history.
+This is my personal collection of Chinese-language presets for interactive fiction and roleplay. Whalesong and Wasabi Milk support Tavo and SillyTavern. The other series currently ship for Tavo. Each series has its own version history.
 
 - **[Wasabi Milk · Jiqi Mao 1.0.1](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/wasabi-milk-v1.0.1)** is a Chinese novel-style roleplay preset for **Gemini 4 Hydrogen (4H) and Gemini Helium (HE)**. Both share one set of writing instructions. Jiqi Mao, the mischievous adult catgirl writer inspired by the Gemini community, stays behind the scenes. She writes direct, conversational prose with an ear for subtext and a taste for candid adult romance. She first weaves your dialogue, actions and private thoughts into the story, then lets the cast respond. Compared with Whalesong, she takes a little more freedom to add small gestures and short replies in your voice. You keep the big decisions. Ask for exact wording or no added actions at any time.
 - **[Whalesong · Big Fat Fish 1.0.3](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/whalesong-v1.0.3)** is the first preset in my DeepSeek-specific series. I tuned it using **DeepSeek-V4.1-Flash-1214**. It aims to tell a good story in everyday scenes and carry the same character voices and relationship history into adult intimacy (NSFW). It asks the model to keep a consistent point of view, ground reactions in each character’s motives and check the last three replies for repetitive phrasing and gestures. Version 1.0.3 asks characters to act on clues they actually have, lets them see the same relationship differently, and keeps sample dialogue separate from established events.
@@ -297,6 +299,6 @@ Wasabi Milk and Whalesong include adult writing guidance intended for adults wri
 - **Tavo** — `Wasabi-Milk-Jiqi-Mao_1.0.1_Tavo.zip`. Import it into your preset library.
 - **SillyTavern** — `Wasabi-Milk-Jiqi-Mao_1.0.1_SillyTavern.zip`. Select **Chat Completion** and import the JSON from the preset controls. The default output is plain prose. The preset does not specify a model, endpoint or sampling settings. Import and prompt assembly were checked in SillyTavern 1.20.1 without live generation.
 
-For DeepSeek, open the [Whalesong v1.0.3 release](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/whalesong-v1.0.3) and select `Whalesong-Big-Fat-Fish_1.0.3.zip` under **Assets**. For Iveya and Eveline, select `1.1.1.zip` on the [v1.1.1 release page](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/v1.1.1). Skip the **Source code** archives. Extract the ZIP, back up your presets and import the Chinese-named JSON into Tavo. The optional Less Restricted edition of Eveline is listed separately in [GitHub Releases](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases).
+For DeepSeek, open the [Whalesong v1.0.3 release](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/whalesong-v1.0.3) and select `Whalesong-Big-Fat-Fish_1.0.3_Tavo.zip` for Tavo or `Whalesong-Big-Fat-Fish_1.0.3_SillyTavern.zip` for SillyTavern Chat Completion. For Iveya and Eveline, select `1.1.1.zip` on the [v1.1.1 release page](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/v1.1.1). Skip the **Source code** archives. Extract the ZIP, back up your presets and import the JSON into the preset panel for your platform. The optional Less Restricted edition of Eveline is listed separately in [GitHub Releases](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases).
 
 This independent community project is distributed under the [MIT License](LICENSE).
