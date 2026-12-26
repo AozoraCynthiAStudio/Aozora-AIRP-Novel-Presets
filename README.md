@@ -1,4 +1,4 @@
-![芥末奶·极其猫 · Gemini 小说式预设](assets/wasabi-milk-preview.jpg)
+![芥末奶·极其猫 · Gemini 小说式预设](https://cdn.jsdelivr.net/gh/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets@112cfe7/assets/wasabi-milk-preview.jpg)
 
 <div align="center">
 
@@ -87,7 +87,7 @@
 
 ---
 
-![鲸歌·大肥鱼 · DeepSeek 特化版](assets/whalesong-preview.jpg)
+![鲸歌·大肥鱼 · DeepSeek 特化版](https://cdn.jsdelivr.net/gh/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets@112cfe7/assets/whalesong-preview.jpg)
 
 <div align="center">
 
