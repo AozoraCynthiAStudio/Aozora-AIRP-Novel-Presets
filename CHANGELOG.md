@@ -1,5 +1,11 @@
 # Changelog
 
+## 芥末奶·极其猫 1.0.0（补充 SillyTavern 版）
+
+- 同一发布页提供 Tavo 和 SillyTavern Chat Completion 两个 ZIP。原 Tavo 文件保持不变。
+- 酒馆版直接输出正文，区分普通接续、继续、代写和静默任务，允许角色卡覆盖主提示与历史后指令。
+- 更新独立漫画风横幅与双平台导入说明。
+
 ## 芥末奶·极其猫 1.0.0（Gemini 通用版）
 
 - 芥末奶系列首次正式发布。主要基于 Gemini 4 Hydrogen（4H）和 Gemini Helium（HE）调校。
