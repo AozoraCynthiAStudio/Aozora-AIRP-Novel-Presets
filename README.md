@@ -1,4 +1,4 @@
-![芥末奶·极其猫 · Gemini 通用版](assets/wasabi-milk-banner.png)
+![芥末奶·极其猫 · Gemini 小说式预设](assets/wasabi-milk-preview.jpg)
 
 <div align="center">
 
@@ -6,29 +6,74 @@
 
 <sub>—— 极其猫 🐱</sub>
 
-**[🐱 芥末奶 v1.0.0 发布页](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/wasabi-milk-v1.0.0)**　·　[🐋 鲸歌 v1.0.2 发布页](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/whalesong-v1.0.2)　·　[选择预设](#选择预设)　·　[导入指南](#下载与使用)　·　[更新日志](CHANGELOG.md)　·　[English](#english)
+**[🐱 芥末奶 v1.0.0 发布页](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/wasabi-milk-v1.0.0)**　·　[🐋 鲸歌 v1.0.2 发布页](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/whalesong-v1.0.2)　·　[选择预设](#选择预设)　·　[导入指南](#下载与使用)　·　[更新日志](CHANGELOG.md)　·　[English](#english)　·　[极其猫原图](assets/wasabi-milk-banner.png)
 
 </div>
 
-这里是**青空的个人预设库**。这里收录我写互动小说、玩角色扮演时用的预设。**芥末奶支持 Tavo 和 SillyTavern（酒馆）**，其余系列目前提供 Tavo 版。各系列独立更新，版本号互不影响。
+这里是**青空的个人预设库**。我把自己用来合写互动小说的预设收在这里。各系列独立更新。
 
 ## 🐱 芥末奶·极其猫　v1.0.0
 
-**Gemini 通用版**　·　**Tavo / SillyTavern**　·　主要调校模型 **Gemini 4 Hydrogen（4H）** 与 **Gemini Helium（HE）**　·　[前往 Release ↗](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/wasabi-milk-v1.0.0)
+**小说式角色扮演预设**　·　**Gemini 4 Hydrogen（4H）与 Gemini Helium（HE）通用**　·　Tavo / SillyTavern
 
-极其猫有个坏习惯。磕到一对冷门角色，全站只有三篇同人，她能连夜读完，嫌不过瘾，自己爬起来写第四篇。
+我想要的小说式接续很简单。把聊天里自己的输入藏起来，只读一轮轮回复，故事依然连得上。你写一句对白、几个动作，甚至只给半个念头，极其猫会先把你的这一段写进故事，再接着往下写。**你既能决定主角往哪儿走，也能像读者一样期待下一页。**
 
-她逛小说站、混酒馆，爱翻冷门资料，也有个绝对不能当众打开的收藏夹。碰上喜欢的戏，她比读者还容易上头。最让她得意的，是写出一个你没想到的小动作，偏偏你一看就知道，换了别人还真做不出来。
+### 幕后执笔的这只猫
 
-我想和这样的写手一起玩。有时我脑子里只有一句台词，也想看看这句话说出去以后，故事里的人会怎么接。
+极其猫是我借用 Gemini 社区的猫娘形象，给「芥末奶」请来的成年写手。蓝紫渐变长发，耳边别着四角星，一条总比嘴巴先泄露心思的尾巴。她极其聪明，也极其喜欢显摆。
+
+她逛论坛、混酒馆，小说站和同人圈里什么冷门题材都肯翻。喜欢的角色配对全站只有三篇文？她能连夜读完，嫌不过瘾，自己爬起来写第四篇。
+
+她感性、好奇、容易上头，还极其好色。她有个绝不能当众打开的收藏夹，也会为了几百页前一句平平无奇的家常话，在读到结局时偷偷抹眼泪。她最得意的本事，是写出一个你压根没想到的小动作，你一看却觉得，嗯，这人还真会这么干。
+
+这股兴致留在幕后。正文里说话的是你卡里的人物，谁也不用跟着她学猫叫。
+
+### 她写起来是什么味道？
+
+**先把人写活，再看这场戏值得停多久。** 芥末奶偏爱直白、有生活气的中文通俗小说。赶路可以一笔带过，等一句答复的几秒钟也能写得很长。日常戏里有熟人间的玩笑与潜台词，争执时允许彼此在意却谁也不肯让步。到了成年亲密戏，她放得开，敢写欲望，也记得这两个人一路走来的交情。
+
+和「鲸歌」一样，她会把你的输入完整润色进正文。**芥末奶多放开了一点共同创作的空间。** 你只写了一个动作，她可以顺着你的人设补一句短答，或让对方先有个主意。承诺要不要给、关系要不要变、故事往哪条路走，关键的一步留给你。
+
+<details>
+<summary>看一段小说式接续示例</summary>
+
+**你写下**
+
+> 我把伞递给她。“到了给我发条消息。”其实我还想问她什么时候回来。
+
+**极其猫可以这样接**
+
+> 我把伞递给她。“到了给我发条消息。”
+>
+> 还有一句“什么时候回来”，我一路从家里带到了车站，到底没问出口。
+>
+> 她按开伞，伞骨啪地一响。雨水顺着伞沿淌下来，正好浇在我鞋尖上。
+>
+> “你站那么远干吗？”
+>
+> 她把伞往我这边偏了偏。“车还没来呢。”
+
+她没听见你的心声。至于要不要趁这几分钟问出口，轮到你了。
+
+</details>
+
+### 写作功能
+
+- **人称与原话**　优先按本轮明确要求切换视角，否则沿用作品和前文。台词默认可润色。想收回发挥空间时，直接写「本轮不替我补充言行，台词逐字保留」。
+- **人物与连续性**　依据角色卡、世界书和已传入的记忆，延续称呼、关系阶段、知情范围、时间、位置和物品去向。未说出口的心思不会自动成为旁人知道的事。
+- **长文与避重**　回看近三轮，用处境的变化带出新反应，减少重复的动作、段落和收尾。保留有意的呼应和角色自己的口头禅。
+- **特殊任务**　支持断点续写、玩家代写、群聊指定发言人，以及作品要求的状态栏和输出格式。
+
+> [!NOTE]
+> 含 NSFW 写作指导，仅供成年人用于成年虚构角色之间的自愿互动。角色卡、上下文、模型与服务渠道都会影响实际表现。
 
 ### 选一个适合你的版本
 
-两个版本共用极其猫的人格和写作规则。打开[芥末奶 v1.0.0 发布页](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/wasabi-milk-v1.0.0)，在 **Assets** 里选一个 ZIP，跳过 **Source code**。解压后导入里面的中文 JSON。
+4H 和 HE 共用同一套写作规则，**只按使用平台选文件**。打开[芥末奶 v1.0.0 发布页](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/wasabi-milk-v1.0.0)，在 **Assets** 里选一个 ZIP，跳过 **Source code**。解压后导入里面的中文 JSON。
 
 | 平台 | 下载文件 | 导入位置 |
 | --- | --- | --- |
-| **Tavo** | `Wasabi-Milk-Jiqi-Mao_1.0.0.zip` | 导入预设库，在聊天里选择。正文默认使用 `<bubble>`，已安装 v1.0.0 的朋友可以继续用。 |
+| **Tavo** | `Wasabi-Milk-Jiqi-Mao_1.0.0_Tavo.zip` | 导入带 `_Tavo` 后缀的 JSON，默认使用 `<bubble>`。已有 v1.0.0 无需重装。 |
 | **SillyTavern（酒馆）** | `Wasabi-Milk-Jiqi-Mao_1.0.0_SillyTavern.zip` | 连接类型选 **Chat Completion（聊天补全）**，在生成参数面板的预设栏点导入，选择带 `_SillyTavern` 后缀的 JSON。 |
 
 酒馆版默认直接输出正文，可沿用角色卡指定的格式。普通回复、滑动换回复和重新生成使用两阶段接续。点击继续或代写时，分别从断点续写或只写玩家一方。没有附带正则、插件、连接信息和采样参数。请保留自己常用的模型与生成设置，长文请留足上下文和回复长度。
@@ -40,34 +85,9 @@
 
 </details>
 
-### 给她半个念头
-
-比如，两个人在车站送别。你只写了这么一句。
-
-> 我把伞递给她。“到了给我发条消息。”其实我还想问她什么时候回来。
-
-极其猫会先把你递伞的动作、说出口的话和留在心里的问题写进正文。接下来，她可以给对方一个出乎意料的反应。比如，对方把伞撑开，又往你头顶偏了偏。
-
-**“你站这么远干吗？车还没来呢。”**
-
-这是一个写法示例。她没听见你的心声，也没替你问出口。两个人却忽然又多了一点时间。
-
-### 哪些地方交给她，哪些留给你？
-
-- **一起执笔。** 她可以顺着你的人设补一句短答、一个小动作或即时感受。重要承诺、关系确认和剧情去向留给你。想自己掌握每一句话，可以写「本轮不要替我补充言行，台词逐字保留」。
-- **人物有主见。** 他们有自己的打算，也可能误会你。答应帮忙和原谅旧事可以发生在不同的时候。角色卡里的关系阶段与触发条件照常生效。
-- **重要的片刻可以写得很长。** 赶路时几句就能换景，等一句答复的几秒钟也值得展开。她会参照最近三轮，少用相同的动作、职业玩笑和收尾套路。
-- **按作品换笔调。** 日常戏里写出熟人之间的默契，冲突里留住各自的立场。成年亲密戏可以直白、热烈，也保留这两个人独有的说话方式。明确暂停就停下。
-- **接得上前文。** 沿用已经传入的记忆、人物知情范围和物品去向。人称先看你本轮的明确要求，再跟随已有视角。支持断点续写、代写、群聊，以及作品指定的正文和状态栏格式。
-
-**选模型时**，可以先用 4H 试人物接话和主动发挥，用 HE 试长段展开和情绪衔接。两款共用一份预设，模型和生成参数在各自客户端自行选择。其他 Gemini 型号也可尝试，实际效果会随角色卡、上下文和服务渠道变化。
-
-> [!NOTE]
-> 芥末奶含 NSFW 写作指导，仅供成年人用于成年虚构角色之间的自愿互动。模型与服务平台的内容限制仍然适用。
-
 ---
 
-![鲸歌·大肥鱼 · DeepSeek 特化版](assets/whalesong-banner.png)
+![鲸歌·大肥鱼 · DeepSeek 特化版](assets/whalesong-preview.jpg)
 
 <div align="center">
 
@@ -75,7 +95,7 @@
 
 <sub>—— 大肥鱼 🐋</sub>
 
-**[🐋 鲸歌 v1.0.2 发布页](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/whalesong-v1.0.2)**
+**[🐋 鲸歌 v1.0.2 发布页](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/whalesong-v1.0.2)**　·　[大肥鱼原图](assets/whalesong-banner.png)
 
 </div>
 
@@ -130,7 +150,7 @@
 
 | 系列与版本 | 适合谁 | 发布页 |
 | --- | --- | --- |
-| **芥末奶 · 1.0.0** | 在 Tavo 或 SillyTavern 使用 Gemini，想把零散灵感写成连续小说，喜欢让人物主动接戏，关键决定自己做 | [芥末奶·极其猫 · Gemini 通用版](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/wasabi-milk-v1.0.0) |
+| **芥末奶 · 1.0.0** | 4H / HE 通用。喜欢读连续的小说正文，也想让写手顺着自己的人设多发挥一点。支持 Tavo 和 SillyTavern | [芥末奶·极其猫 · Gemini 小说式预设](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/wasabi-milk-v1.0.0) |
 | **鲸歌 · 1.0.2** | 使用 DeepSeek，喜欢通俗小说的节奏、自然的对白和有生活气的人物 | [鲸歌·大肥鱼 · DeepSeek 特化版](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/whalesong-v1.0.2) |
 | **织语 · 1.1.1** | 喜欢简洁、中性的写作指导，希望不额外引入叙事人格 | [伊薇娅·织语](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/v1.1.1) |
 | **织境 · 1.1.1** | 喜欢由「活着的编年者」在幕后衔接人物关系与长线剧情 | [伊芙琳·织境](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/v1.1.1) |
@@ -259,7 +279,7 @@
 
 This is my personal collection of Chinese-language presets for interactive fiction and roleplay. Wasabi Milk supports Tavo and SillyTavern. The other series currently ship for Tavo. Each series has its own version history.
 
-- **[Wasabi Milk · Jiqi Mao 1.0.0](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/wasabi-milk-v1.0.0)** is my Gemini preset, tuned with **Gemini 4 Hydrogen (4H)** and **Gemini Helium (HE)**. Jiqi Mao is a curious catgirl writer who reads every story about her favorite obscure pairing, then stays up to write the next one. She turns your notes into prose before the cast responds. She may add a gesture or a quick reply for your character, leaving commitments and major decisions to you. Ask her to preserve your exact wording or leave all your actions to you.
+- **[Wasabi Milk · Jiqi Mao 1.0.0](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/wasabi-milk-v1.0.0)** is a Chinese novel-style roleplay preset for **Gemini 4 Hydrogen (4H) and Gemini Helium (HE)**. Both share one set of writing instructions. Jiqi Mao, the mischievous adult catgirl writer inspired by the Gemini community, stays behind the scenes. She writes direct, conversational prose with an ear for subtext and a taste for candid adult romance. She first weaves your dialogue, actions and private thoughts into the story, then lets the cast respond. Compared with Whalesong, she takes a little more freedom to add small gestures and short replies in your voice. You keep the big decisions. Ask for exact wording or no added actions at any time.
 - **[Whalesong · Big Fat Fish 1.0.2](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/whalesong-v1.0.2)** is the first preset in my DeepSeek-specific series. I tuned it using **DeepSeek-V4.1-Flash-1214**. It aims to tell a good story in everyday scenes and carry the same character voices and relationship history into adult intimacy (NSFW). It asks the model to keep a consistent point of view, ground reactions in each character’s motives and check the last three replies for repetitive phrasing and gestures.
 - **[Iveya Zhiyu 1.1.1](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/v1.1.1)** uses a compact structure without a separate narrator persona.
 - **[Eveline Zhijing 1.1.1](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/v1.1.1)** uses a behind-the-scenes chronicler to follow character relationships and long-running storylines.
@@ -270,9 +290,9 @@ This is my personal collection of Chinese-language presets for interactive ficti
 
 Wasabi Milk and Whalesong include adult writing guidance intended for adults writing about consenting adult fictional characters. Model and provider restrictions still apply. Results vary by model, provider and context.
 
-**Gemini downloads.** Choose one ZIP on the [Wasabi Milk v1.0.0 release page](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/wasabi-milk-v1.0.0). Extract the JSON inside. Skip the automatic source archives.
+**Gemini downloads.** Choose by platform only. Select one ZIP on the [Wasabi Milk v1.0.0 release page](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/wasabi-milk-v1.0.0). Extract the JSON inside. Skip the automatic source archives.
 
-- **Tavo** — `Wasabi-Milk-Jiqi-Mao_1.0.0.zip`. Import it into your preset library.
+- **Tavo** — `Wasabi-Milk-Jiqi-Mao_1.0.0_Tavo.zip`. Import it into your preset library.
 - **SillyTavern** — `Wasabi-Milk-Jiqi-Mao_1.0.0_SillyTavern.zip`. Select **Chat Completion** and import the JSON from the preset controls. The default output is plain prose. The preset does not specify a model, endpoint or sampling settings. Import and prompt assembly were checked in SillyTavern 1.20.1 without live generation.
 
 For DeepSeek, open the [Whalesong v1.0.2 release](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/whalesong-v1.0.2) and select `Whalesong-Big-Fat-Fish_1.0.2.zip` under **Assets**. For Iveya and Eveline, select `1.1.1.zip` on the [v1.1.1 release page](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases/tag/v1.1.1). Skip the **Source code** archives. Extract the ZIP, back up your presets and import the Chinese-named JSON into Tavo. The optional Less Restricted edition of Eveline is listed separately in [GitHub Releases](https://github.com/AozoraCynthiAStudio/Aozora-AIRP-Novel-Presets/releases).
