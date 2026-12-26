@@ -1,3 +1,54 @@
+![芥末奶·极其猫 · Gemini 通用版](assets/wasabi-milk-banner.png)
+
+<div align="center">
+
+**「哼哼……你以为只有你想看吗？本猫可是极其期待接下来的发展喵！」**
+
+<sub>—— 极其猫 🐱</sub>
+
+**[🐱 芥末奶 v1.0.0 发布页](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/wasabi-milk-v1.0.0)**　·　[🐋 鲸歌 v1.0.2 发布页](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.2)　·　[选择预设](#选择预设)　·　[导入指南](#下载与使用)　·　[更新日志](CHANGELOG.md)　·　[English](#english)
+
+</div>
+
+这里是**青空的个人预设库**。我把自己在 Tavo 里写互动小说、玩角色扮演时用的预设收在这里。各系列独立更新，版本号互不影响。
+
+## 🐱 芥末奶·极其猫　v1.0.0
+
+**Gemini 通用版**　·　主要调校模型 **Gemini 4 Hydrogen（4H）** 与 **Gemini Helium（HE）**　·　[前往 Release ↗](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/wasabi-milk-v1.0.0)
+
+极其猫有个坏习惯。磕到一对冷门角色，全站只有三篇同人，她能连夜读完，嫌不过瘾，自己爬起来写第四篇。
+
+她逛小说站、混酒馆，爱翻冷门资料，也有个绝对不能当众打开的收藏夹。碰上喜欢的戏，她比读者还容易上头。最让她得意的，是写出一个你没想到的小动作，偏偏你一看就知道，换了别人还真做不出来。
+
+我想和这样的写手一起玩。有时我脑子里只有一句台词，也想看看这句话说出去以后，故事里的人会怎么接。
+
+### 给她半个念头
+
+比如，两个人在车站送别。你只写了这么一句。
+
+> 我把伞递给她。“到了给我发条消息。”其实我还想问她什么时候回来。
+
+极其猫会先把你递伞的动作、说出口的话和留在心里的问题写进正文。接下来，她可以给对方一个出乎意料的反应。比如，对方把伞撑开，又往你头顶偏了偏。
+
+**“你站这么远干吗？车还没来呢。”**
+
+这是一个写法示例。她没听见你的心声，也没替你问出口。两个人却忽然又多了一点时间。
+
+### 哪些地方交给她，哪些留给你？
+
+- **一起执笔。** 她可以顺着你的人设补一句短答、一个小动作或即时感受。重要承诺、关系确认和剧情去向留给你。想自己掌握每一句话，可以写「本轮不要替我补充言行，台词逐字保留」。
+- **人物有主见。** 他们有自己的打算，也可能误会你。答应帮忙和原谅旧事可以发生在不同的时候。角色卡里的关系阶段与触发条件照常生效。
+- **重要的片刻可以写得很长。** 赶路时几句就能换景，等一句答复的几秒钟也值得展开。她会参照最近三轮，少用相同的动作、职业玩笑和收尾套路。
+- **按作品换笔调。** 日常戏里写出熟人之间的默契，冲突里留住各自的立场。成年亲密戏可以直白、热烈，也保留这两个人独有的说话方式。明确暂停就停下。
+- **接得上前文。** 沿用已经传入的记忆、人物知情范围和物品去向。人称先看你本轮的明确要求，再跟随已有视角。支持断点续写、代写、群聊，以及作品指定的正文和状态栏格式。
+
+**选模型时**，可以先用 4H 试人物接话和主动发挥，用 HE 试长段展开和情绪衔接。两款共用一份预设，模型和生成参数在 Tavo 里自行选择。其他 Gemini 型号也可尝试，实际效果会随角色卡、上下文和服务渠道变化。
+
+> [!NOTE]
+> 芥末奶含 NSFW 写作指导，仅供成年人用于成年虚构角色之间的自愿互动。模型与服务平台的内容限制仍然适用。
+
+---
+
 ![鲸歌·大肥鱼 · DeepSeek 特化版](assets/whalesong-banner.png)
 
 <div align="center">
@@ -6,11 +57,9 @@
 
 <sub>—— 大肥鱼 🐋</sub>
 
-**[🐋 鲸歌 v1.0.2 发布页](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.2)**　·　[选择预设](#选择预设)　·　[导入指南](#下载与使用)　·　[更新日志](CHANGELOG.md)　·　[English](#english)
+**[🐋 鲸歌 v1.0.2 发布页](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.2)**
 
 </div>
-
-这里是**青空的个人预设库**。我把自己在 Tavo 里写互动小说、玩角色扮演时用的预设收在这里。各系列独立更新，版本号互不影响。
 
 ## 🐋 鲸歌·大肥鱼　v1.0.2
 
@@ -63,6 +112,7 @@
 
 | 系列与版本 | 适合谁 | 发布页 |
 | --- | --- | --- |
+| **芥末奶 · 1.0.0** | 使用 Gemini，想把零散灵感写成连续小说，喜欢让人物主动接戏，关键决定自己做 | [芥末奶·极其猫 · Gemini 通用版](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/wasabi-milk-v1.0.0) |
 | **鲸歌 · 1.0.2** | 使用 DeepSeek，喜欢通俗小说的节奏、自然的对白和有生活气的人物 | [鲸歌·大肥鱼 · DeepSeek 特化版](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.2) |
 | **织语 · 1.1.1** | 喜欢简洁、中性的写作指导，希望不额外引入叙事人格 | [伊薇娅·织语](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/v1.1.1) |
 | **织境 · 1.1.1** | 喜欢由「活着的编年者」在幕后衔接人物关系与长线剧情 | [伊芙琳·织境](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/v1.1.1) |
@@ -169,6 +219,7 @@
 ## 下载与使用
 
 1. 打开对应的发布页，在页面下方的 **Assets** 里下载一个文件即可。
+   - [芥末奶·极其猫 v1.0.0](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/wasabi-milk-v1.0.0) 请选择 `Wasabi-Milk-Jiqi-Mao_1.0.0.zip`。
    - [鲸歌·大肥鱼 v1.0.2](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.2) 请选择 `Whalesong-Big-Fat-Fish_1.0.2.zip`。
    - [织语与织境 v1.1.1](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/v1.1.1) 请选择 `1.1.1.zip`，内含两个预设。
 2. 跳过 GitHub 自动生成的 **Source code** 源码包。解压下载的 ZIP，备份已有预设，再把需要的中文 JSON 文件导入 Tavo。
@@ -187,6 +238,7 @@
 
 This is my personal collection of Chinese-language presets for interactive fiction and roleplay in Tavo. Each series has its own version history.
 
+- **[Wasabi Milk · Jiqi Mao 1.0.0](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/wasabi-milk-v1.0.0)** is my Gemini preset, tuned with **Gemini 4 Hydrogen (4H)** and **Gemini Helium (HE)**. Jiqi Mao is a curious catgirl writer who reads every story about her favorite obscure pairing, then stays up to write the next one. She turns your notes into prose before the cast responds. She may add a gesture or a quick reply for your character, leaving commitments and major decisions to you. Ask her to preserve your exact wording or leave all your actions to you.
 - **[Whalesong · Big Fat Fish 1.0.2](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.2)** is the first preset in my DeepSeek-specific series. I tuned it using **DeepSeek-V4.1-Flash-1214**. It aims to tell a good story in everyday scenes and carry the same character voices and relationship history into adult intimacy (NSFW). It asks the model to keep a consistent point of view, ground reactions in each character’s motives and check the last three replies for repetitive phrasing and gestures.
 - **[Iveya Zhiyu 1.1.1](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/v1.1.1)** uses a compact structure without a separate narrator persona.
 - **[Eveline Zhijing 1.1.1](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/v1.1.1)** uses a behind-the-scenes chronicler to follow character relationships and long-running storylines.
@@ -195,8 +247,8 @@ This is my personal collection of Chinese-language presets for interactive ficti
 
 **Continuity and pacing.** Quoted dialogue may be polished unless you ask to keep it verbatim. Private thoughts stay private. Relationship changes follow the card’s conditions, and the most recent established facts take precedence over older summaries. The preset tracks positions and belongings within the supplied context, keeps transitions short and asks the model to resume interrupted replies where they stopped.
 
-Whalesong includes adult writing guidance intended for adults writing about consenting adult fictional characters. It does not aim to bypass model or provider restrictions. Results vary by model, provider and context.
+Wasabi Milk and Whalesong include adult writing guidance intended for adults writing about consenting adult fictional characters. Model and provider restrictions still apply. Results vary by model, provider and context.
 
-Open the [Whalesong v1.0.2 release](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.2) and select `Whalesong-Big-Fat-Fish_1.0.2.zip` under **Assets**. For Iveya and Eveline, select `1.1.1.zip` on the [v1.1.1 release page](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/v1.1.1). Skip the **Source code** archives. Extract the ZIP, back up your presets and import the Chinese-named JSON into Tavo. The optional Less Restricted edition of Eveline is listed separately in [GitHub Releases](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases).
+For Gemini, download `Wasabi-Milk-Jiqi-Mao_1.0.0.zip` from the [Wasabi Milk v1.0.0 release](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/wasabi-milk-v1.0.0). For DeepSeek, open the [Whalesong v1.0.2 release](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.2) and select `Whalesong-Big-Fat-Fish_1.0.2.zip` under **Assets**. For Iveya and Eveline, select `1.1.1.zip` on the [v1.1.1 release page](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/v1.1.1). Skip the **Source code** archives. Extract the ZIP, back up your presets and import the Chinese-named JSON into Tavo. The optional Less Restricted edition of Eveline is listed separately in [GitHub Releases](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases).
 
 This independent community project is distributed under the [MIT License](LICENSE).
